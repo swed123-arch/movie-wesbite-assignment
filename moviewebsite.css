@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+#inputtext {
+    padding: 8px;
+    width: 250px;
+    font-size: 16px;
+}
+
+#searchBtn {
+    padding: 8px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+#movies {
+    margin-top: 20px;
+}
+#movies {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background-color: white;
+    width: 220px;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.movie-card img {
+    width: 100%;
+}
+
+.movie-info h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.movie-info p {
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+.credit {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+}
